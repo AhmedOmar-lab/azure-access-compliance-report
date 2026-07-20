@@ -1,0 +1,11 @@
+user_principal_name,display_name,department,account_enabled,mfa_registered,last_sign_in,assigned_role,role_type,last_role_review
+alice.nowak@contoso.com,Alice Nowak,Finance,TRUE,TRUE,2026-07-18,Reader,standard,2026-05-01
+bartek.kowalski@contoso.com,Bartek Kowalski,IT,TRUE,TRUE,2026-07-19,Global Administrator,privileged,2026-01-10
+carla.silva@contoso.com,Carla Silva,Sales,TRUE,FALSE,2026-06-02,Reader,standard,2026-04-15
+dawid.wojcik@contoso.com,Dawid Wojcik,IT,TRUE,TRUE,2026-07-20,User Access Administrator,privileged,2025-11-20
+ewa.zielinska@contoso.com,Ewa Zielinska,HR,FALSE,TRUE,2025-12-01,Reader,standard,2025-10-01
+farid.hassan@contoso.com,Farid Hassan,IT,TRUE,FALSE,2026-07-15,Security Administrator,privileged,2026-06-01
+grace.lee@contoso.com,Grace Lee,Marketing,TRUE,TRUE,2026-07-10,Reader,standard,2026-03-01
+hassan.ali@contoso.com,Hassan Ali,IT,TRUE,TRUE,2026-02-01,Global Administrator,privileged,2025-08-01
+irena.novak@contoso.com,Irena Novak,Finance,TRUE,TRUE,2026-07-17,Contributor,standard,2026-06-10
+jakub.baran@contoso.com,Jakub Baran,IT,TRUE,FALSE,2026-07-20,Privileged Role Administrator,privileged,2026-07-01

@@ -1,0 +1,9 @@
+severity,user,name,issue,detail
+Critical,farid.hassan@contoso.com,Farid Hassan,Privileged account missing MFA,'Security Administrator' assigned but MFA not registered
+Critical,jakub.baran@contoso.com,Jakub Baran,Privileged account missing MFA,'Privileged Role Administrator' assigned but MFA not registered
+High,bartek.kowalski@contoso.com,Bartek Kowalski,Stale privileged role review,'Global Administrator' last reviewed 192 days ago (limit: 90)
+High,dawid.wojcik@contoso.com,Dawid Wojcik,Stale privileged role review,'User Access Administrator' last reviewed 243 days ago (limit: 90)
+High,hassan.ali@contoso.com,Hassan Ali,Stale privileged role review,'Global Administrator' last reviewed 354 days ago (limit: 90)
+Medium,ewa.zielinska@contoso.com,Ewa Zielinska,Disabled account retains role assignment,Account disabled but still holds 'Reader'
+Medium,hassan.ali@contoso.com,Hassan Ali,Inactive account,No sign-in for 170 days (limit: 60)
+Low,ewa.zielinska@contoso.com,Ewa Zielinska,Inactive account,No sign-in for 232 days (limit: 60)
