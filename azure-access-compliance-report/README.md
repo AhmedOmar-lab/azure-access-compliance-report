@@ -16,13 +16,15 @@ This mirrors a recurring identity governance task in enterprise Azure environmen
 ## Usage
 
 ```bash
-pip install -r requirements.txt  # no external deps, but kept for consistency
+pip install -r requirements.txt
 python generate_report.py --input sample_data/users.csv --output report
 ```
 
 This produces:
+- `report.html` — a visual dashboard with charts (open in any browser)
 - `report.md` — human-readable Markdown report, sorted by severity
-- `report.csv` — the same findings in CSV, for feeding into a dashboard or ticketing system
+- `report.csv` — the same findings in CSV, for feeding into a ticketing system
+- `report_severity_chart.png` / `report_issue_chart.png` — standalone chart images
 
 ### Example output
 
@@ -31,9 +33,22 @@ Evaluated 10 users as of 2026-07-21
 Findings: 8
   -> report.csv
   -> report.md
+  -> report.html  (open this in a browser for the visual dashboard)
+  -> report_severity_chart.png
+  -> report_issue_chart.png
 ```
 
-See [`sample_data/report.md`](sample_data/report.md) for a full example run against the included sample dataset.
+### Sample charts
+
+Findings by severity, generated from the included sample dataset:
+
+![Findings by severity](sample_data/report_severity_chart.png)
+
+Findings by issue type:
+
+![Findings by issue type](sample_data/report_issue_chart.png)
+
+See [`sample_data/report.md`](sample_data/report.md) for the full findings table, or open [`sample_data/report.html`](sample_data/report.html) locally for the full interactive-style dashboard.
 
 ## Input format
 
